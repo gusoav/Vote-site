@@ -742,7 +742,8 @@
     },
     {
       "date": "2026-12-03",
-      "mira": "green"
+      "mira": "green",
+      "gianfranco": "orange"
     }
   ]
 }
