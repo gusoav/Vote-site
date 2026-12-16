@@ -802,6 +802,10 @@
       "date": "2026-12-15",
       "mira": "green",
       "gianfranco": "orange"
+    },
+    {
+      "date": "2026-12-16",
+      "gianfranco": "orange"
     }
   ]
 }
